@@ -39,3 +39,12 @@ ich_gunrecoil/<br>
 ├── __resource.lua # FiveM resource manifest<br>
 ├── recoil.lua # Recoil customization & weapon settings<br>
 └── README.md Project documentation<br>
+
+### 📦 Installation
+
+1. Clone or download the repository.
+2. Place the `ich_gunrecoil` folder in your `resources` directory.
+3. Add the following line to your `server.cfg`:
+
+```cfg
+ensure ich_gunrecoil
